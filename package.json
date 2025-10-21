@@ -1,0 +1,20 @@
+{
+  "name": "lab_2_final",
+  "version": "1.0.0",
+  "description": "React (JSX) + Node/Express + MongoDB app for learning algebra with visuals, persistence, and analytics.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend start\"",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "test:ci": "npm --prefix backend run test:ci"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
